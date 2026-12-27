@@ -79,7 +79,7 @@ See [TEMPLATE_GUIDE.md](TEMPLATE_GUIDE.md) for detailed instructions.
 
 ```hcl
 module "base_path_mapping" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-apigateway-base-path-mapping-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-apigateway-base-path-mapping-aws.git?ref=v1.1.0"
 
   # tf-label naming inputs
   namespace   = "eg"
@@ -98,7 +98,7 @@ Set `enabled = false` to keep the module in the configuration without creating a
 
 ```hcl
 module "base_path_mapping" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-apigateway-base-path-mapping-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-apigateway-base-path-mapping-aws.git?ref=v1.1.0"
 
   enabled     = false
   namespace   = "eg"
